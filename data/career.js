@@ -17,21 +17,26 @@ SITE.CAREER = [
       'Completed CAQH, PECOS and Medicare credentialing so the practice could bill from the start.',
       'Sole operational, compliance and HR owner: stood up HR, payroll and benefits, job architecture, hiring, onboarding and compliance documentation.',
       'Set launch readiness gates and ownership points across every workstream.',
-      'Led brand strategy and launch marketing, from creative direction to paid media and SEO.'
+      'Led brand strategy and launch marketing, from creative direction to paid media and SEO.',
+      'Tracked provider utilization by site and reported weekly to leadership.',
+      'Set up QuickBooks Online and the administrative systems so each new site opened on a checklist.',
+      'Wrote the handbook and policies, set up state registrations, and built background screening, licensing and credentialing files.',
+      'Hired clinical and support staff and served as the sole point of contact for every employee question.',
+      'Built the compliance program and kept personnel and credentialing files survey-ready.'
     ],
     pills: ['0 → 1', '8 ALF sites', '$500K / month']
   },
   {
-    id: 'wave', org: 'The Wave International', role: 'Chief Operating Officer / Senior HR Leader', when: '2020 – Oct 2026', start: 2020,
+    id: 'wave', org: 'The Wave International', role: 'Chief Operating Officer / Senior HR Leader', when: '2019 – Oct 2026', start: 2020,
     place: 'Clearwater, FL · Multi-site behavioral health', lanes: ['ops', 'people', 'transform'],
     built: 'An operating backbone for a company that grew 48x.',
     bullets: [
-      'Promoted from Director of Human Resources (Sep 2019 – Jan 2020) into full enterprise operating leadership.',
+      'Joined as Director of Human Resources in Sep 2019 and was promoted to COO within four months, into full enterprise operating leadership.',
       'Owned enterprise operations end to end: clinical service delivery, finance and accounting, billing, HR and payroll, credentialing, marketing, technology, vendors, facilities and compliance.',
       'Scaled the organization from about $500K to $24M annualized revenue, acquiring and integrating existing centers and launching new ones to reach 10 facilities nationwide.',
       'Built repeatable launch playbooks covering workforce forecasting, recruiting, credentialing, licensing, payer readiness, billing, facilities, technology, policies and opening-day execution.',
       'Forecast clinician and support-staff demand from licensed capacity, regulatory staffing ratios, expected census, hiring lead times, credentialing timelines and turnover.',
-      'Directed billing, credentialing and payer-integration improvements that contributed about 20% more revenue through cleaner claims and a faster path from onboarding to reimbursable care.',
+      'Directed billing, credentialing and payer-integration improvements that contributed about 20% more revenue and 25% fewer denials through cleaner claims and a faster path from onboarding to reimbursable care.',
       'Designed clinical and EHR operating frameworks that improved patient outcomes and satisfaction about 30% while maintaining HIPAA, CMS and program-level compliance.',
       'Cut operating expenses 15% through workflow redesign, automation, vendor management and tighter controls.',
       'Established KPI dashboards, financial reviews and a recurring operating cadence that gave leadership real-time visibility into revenue, capacity, staffing and risk.',
@@ -40,7 +45,20 @@ SITE.CAREER = [
       'Sole People function alongside COO duties: recruiting, onboarding, payroll, total rewards, benefits, leaves, employee relations, investigations, performance and offboarding.',
       'Implemented BambooHR and Gusto from selection through configuration and data migration, and trained every employee and manager on self-service.',
       'Built SOPs, lifecycle documentation and manager accountability frameworks so every new location launched on a consistent, compliant foundation.',
-      'Built public-company-ready HR infrastructure: compliance frameworks, policy documentation and audit-ready people operations aligned to SEC and Nasdaq requirements.'
+      'Built public-company-ready HR infrastructure: compliance frameworks, policy documentation and audit-ready people operations aligned to SEC and Nasdaq requirements.',
+      'Second-in-command reporting to the CEO: every manager reported to me, and I set company goals, KPIs and the weekly and monthly operating rhythm.',
+      "Led the operating side of the company's sale to a larger healthcare group.",
+      'Owned budgets, forecasts and the monthly close, with profitability tracked by location, program, client and payer.',
+      'Turned the largest site from a deep monthly loss to a 10 to 15% margin.',
+      'Built the admissions (sales) team and ran all marketing; implemented the CRM, payer contracting and new referral channels, lifting conversion 25%+ and cutting cost per admission about 35%.',
+      'Launched a telehealth program.',
+      'Automated intake and follow-up, cutting response time to new inquiries from 20+ minutes to under 5.',
+      'Built The Wave University, a learning platform for 350+ staff that replaced three vendors.',
+      'Passed every licensing, Joint Commission and payer audit.',
+      'Kept the organization compliant in every state served: licensing, background screening, credentialing, employment law and survey-ready personnel files, with SOC 2 audit-ready documentation.',
+      'Led the annual review process, built the pay structure, benchmarked roles and equipped managers to set goals, document performance and make fair promotion decisions.',
+      "Administered payroll, benefits and 401(k) with brokers and vendors, and ran leave, workers' comp and unemployment claims.",
+      'Created and led the DEI program and led remote and distributed teams.'
     ],
     pills: ['$24M', '10 facilities', '15% OpEx cut', '~20% revenue lift']
   },
@@ -56,7 +74,13 @@ SITE.CAREER = [
       'Owned talent acquisition, onboarding, employee relations, compensation, benefits, performance and org development, and coordinated multi-state compliance for every launch.',
       'Built real-time BI on project activity, capacity, productivity and staffing so leaders could spot constraints early.',
       'Standardized workflows across markets, cutting project timelines about 25% and payroll admin costs about 40%.',
-      'Helped lead the transition from NetSuite to Microsoft Dynamics, from workflow design through user adoption.'
+      'Helped lead the transition from NetSuite to Microsoft Dynamics, from workflow design through user adoption.',
+      'Sat on the executive team and owned workforce-cost planning, labor forecasting, staffing models and the project-level labor reporting leadership used to manage margin.',
+      "Handled state registrations, workers' comp, leave and compliance in every state the company worked in.",
+      'Owned employee and labor relations: investigations, corrective action, grievances and manager coaching with leadership and counsel.',
+      'Managed DOT files, drug and alcohol testing and OSHA recordkeeping for a field workforce.',
+      'Rebuilt compensation into levels and bands and owned the HR budget.',
+      'Recruited globally sourced technical talent with H-1B and LCA filings through counsel.'
     ],
     pills: ['~40 projects', '1,000+ employees', '25% faster', '40% lower admin cost']
   },
@@ -70,7 +94,11 @@ SITE.CAREER = [
       'Owned retail and direct-to-consumer operations for health, wellness and skincare products: purchasing, inventory, replenishment, vendors and customer support.',
       'Built retention and performance programs that cut turnover about 15% and earned Best Place to Work in Cobb County.',
       'Built consistent hiring, training, employee relations and performance practices across the network.',
-      'Introduced HR technology used at all 20 sites.'
+      'Introduced HR technology used at all 20 sites.',
+      'Managed the employer-of-record relationship, then led the move to direct employment with payroll, benefits and registrations in-house.',
+      'Wrote the handbook and designed the first formal review cycle and manager training.',
+      'Served as benefits and 401(k) plan administrator with brokers.',
+      'Ran retail budgets and KPIs, customer experience standards, and POS and CRM rollouts.'
     ],
     pills: ['20 launches', '~15% lower turnover', 'Best Place to Work']
   },
@@ -83,7 +111,9 @@ SITE.CAREER = [
       'Embedded workforce leader on a Southern California Edison IT engagement with 150+ onsite consultants and a 360+ person India-based delivery team.',
       'Delivered compensation, talent and org structure work across both countries.',
       'Benchmarked executive compensation, cutting related costs about 45%.',
-      'Redesigned the recruiting workflow end to end, cutting time-to-hire about 20%.'
+      'Redesigned the recruiting workflow end to end, cutting time-to-hire about 20%.',
+      'Ran U.S. and India technical recruiting and workforce planning with the client.',
+      'Managed immigration (PERM, I-140, OPT) with counsel and operated under a PEO.'
     ],
     pills: ['14-person U.S. + India team', '360+ offshore delivery', '~45% comp savings', '20% faster hiring']
   },
@@ -95,7 +125,9 @@ SITE.CAREER = [
       'Stepped into an existing HR department that needed a reset and rebuilt it: policies, procedures, documentation and manager practices.',
       'Kept a California employer compliant with state labor law and with the workforce requirements of its government and commercial contracts.',
       'Owned post-award onboarding for engineers and IT professionals placed on client projects for NASA, Disney, Sony, FOX and Warner Bros.',
-      'Led talent initiatives that improved retention about 25%.'
+      'Led talent initiatives that improved retention about 25%.',
+      'Administered Service Contract Act classifications and health-and-welfare reconciliation with payroll, and supported DCAA timekeeping.',
+      'Coordinated background checks and clearances for client sites.'
     ],
     pills: ['HR turnaround', 'CA + contract compliance', '25% better retention']
   },
@@ -106,7 +138,8 @@ SITE.CAREER = [
     bullets: [
       'Four promotions in seven years: HR Assistant (2001), HR Generalist (2003), HR Manager (2005), HR Director (2007), then Plant Operations Manager.',
       'As HR Director, owned full-cycle HR for a 150-person, three-shift plant, including labor relations, compensation, benefits and safety compliance.',
-      'Promoted to run day-to-day operations for the 150-employee, three-shift bottling plant across production, scheduling, quality, safety, labor and cost control.'
+      'Promoted to run day-to-day operations for the 150-employee, three-shift bottling plant across production, scheduling, quality, safety, labor and cost control.',
+      'Handled HR, benefits, leave, investigations, labor relations and compliance for a three-shift union plant.'
     ],
     pills: ['150 employees', '3 shifts']
   },
