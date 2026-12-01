@@ -273,6 +273,7 @@ section.dark{background:var(--teal);background-image:radial-gradient(1200px 420p
 .acc summary::-webkit-details-marker{display:none}
 .acc summary:after{content:"+";font-family:var(--sans);font-size:22px;line-height:1;color:var(--terra);flex:none}
 .acc details[open] summary:after{content:"−"}
+.acc details .tags{padding:0 0 16px}
 .acc details p{padding:0 0 14px;font-size:14.5px;color:var(--muted);max-width:760px}
 .search{display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:0 18px;min-width:min(340px,100%)}
 .search:focus-within{border-color:var(--teal)}
@@ -579,7 +580,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
     <div class="split">
       <div class="tablist" id="compTabs" role="tablist" aria-label="Compliance areas"></div>
-      <div class="panel" id="compPanel" role="tabpanel"></div>
+      <div class="panel" id="compPanel" role="tabpanel" hidden></div>
+      <p class="count" style="margin:0;text-align:center">Tap any area to open it. Tap it again to close.</p>
     </div>
   </div>
 </section>
@@ -954,14 +956,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   })();
 
   /* ---------- generic side tabs ---------- */
-  function sideTabs(listEl,items,labelFn,countFn,onPick){
-    var tabs=[];
+  function sideTabs(listEl,items,labelFn,countFn,onPick,canClose){
+    var tabs=[],cur=-1;
     items.forEach(function(it,i){
       var t=el('button','tab');t.setAttribute('role','tab');add(t,el('span',null,labelFn(it)));
       var n=countFn&&countFn(it);if(n!=null)t.appendChild(el('small',null,String(n)));
-      t.addEventListener('click',function(){pick(i)});tabs.push(t);listEl.appendChild(t);
+      t.addEventListener('click',function(){pick(canClose&&cur===i?-1:i)});tabs.push(t);listEl.appendChild(t);
     });
-    function pick(i){tabs.forEach(function(t,j){t.setAttribute('aria-selected',String(i===j))});if(i>=0)onPick(items[i])}
+    function pick(i){cur=i;tabs.forEach(function(t,j){t.setAttribute('aria-selected',String(i===j));if(canClose)t.setAttribute('aria-expanded',String(i===j))});if(i>=0)onPick(items[i]);else if(canClose)onPick(null)}
     return pick;
   }
 
@@ -972,19 +974,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     function groupsOf(c){return c.groups||(c.items?[{label:null,items:c.items}]:[])}
     function total(c){return groupsOf(c).reduce(function(n,g){return n+g.items.length},(c.detail||[]).filter(function(d){return d.confirmed!==false}).length)}
     var pick=sideTabs($('compTabs'),S.COMPLIANCE,function(c){return c.title},total,function(c){
-      clear(panel);add(panel,el('h3',null,c.title),el('p','bl',c.blurb));
+      clear(panel);panel.hidden=!c;if(!c)return;
+      add(panel,el('h3',null,c.title),el('p','bl',c.blurb));
       var det=(c.detail||[]).filter(function(d){return d.confirmed!==false});
       if(det.length){
         var acc=el('div','acc');
-        det.forEach(function(d,i){var dt=el('details');if(i===0)dt.open=true;add(dt,el('summary',null,d.name),el('p',null,d.desc));acc.appendChild(dt)});
+        det.forEach(function(d,i){var dt=el('details');add(dt,el('summary',null,d.name),el('p',null,d.desc));if(d.tags&&d.tags.length){var tg=el('div','tags');d.tags.forEach(function(t){tg.appendChild(el('span','tag',t))});dt.appendChild(tg)}acc.appendChild(dt)});
         panel.appendChild(acc);
       }
       groupsOf(c).forEach(function(g){
         var tg=el('div','tags');g.items.forEach(function(t){tg.appendChild(el('span','tag',t))});
         add(panel,g.label?el('h4',null,g.label):null,tg);
       });
-    });
-    pick(0);
+    },true);
+    pick(-1);
   })();
 
   /* ---------- experience ---------- */
