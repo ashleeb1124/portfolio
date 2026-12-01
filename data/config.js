@@ -12,7 +12,7 @@ SITE.CONFIG = {
   EMAIL: 'ashlee.bryant@yahoo.com',
   LINKEDIN_URL: 'https://www.linkedin.com/in/ashleebryantmba',
   PORTFOLIO_URL: 'https://ashleebryantbrand.netlify.app',
-  LOCATION: 'San Antonio, Florida',
+  LOCATION: 'Remote',
 
   /* BOOKING_URL — Calendly opens as a popup on the page. Any other link opens in a new tab.
      If emptied, every "Book a conversation" button opens a pre-written email instead. */

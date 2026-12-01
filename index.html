@@ -643,7 +643,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   $('navCreds').textContent=C.CREDENTIALS.split(' · ').slice(0,1).concat(C.CREDENTIALS.split(' · ').slice(2,3)).join(' · ');
   C.AVAILABILITY.forEach(function(a){$('avail').appendChild(el('span',null,a))});
   add($('foot'),document.createTextNode('© '+new Date().getFullYear()+' '+C.NAME+' · '+C.CREDENTIALS));
-  $('footLoc').textContent=C.LOCATION+' · Remote U.S.';
+  $('footLoc').textContent=C.LOCATION;
   $('liBtn').href=C.LINKEDIN_URL;
   var digits=C.PHONE.replace(/\D/g,''),intl='+1'+digits;
   [[C.EMAIL,'mailto:'+C.EMAIL],[C.PHONE,'tel:'+intl],['linkedin.com/in/'+C.LINKEDIN_URL.split('/in/')[1],C.LINKEDIN_URL]].forEach(function(p){
