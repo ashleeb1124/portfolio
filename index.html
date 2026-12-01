@@ -143,9 +143,16 @@ section.band{background:var(--band);border-top:1px solid var(--line);border-bott
 /* ---------- role picker ---------- */
 .fit{padding:0 0 44px}
 .fitbox{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 26px;box-shadow:var(--shadow)}
-.fit-top{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
-.fit-top h2{font-size:23px;white-space:nowrap}
-.fit-top .chips{flex:1}
+.fit-top{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px 28px}
+.fit-top h2{font-size:25px;white-space:nowrap}
+.fit-top .linkbtn{margin-top:6px;display:inline-block}
+.evenchips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.evenchips .chip{text-align:center;line-height:1.25;border-radius:12px;padding:10px 12px}
+#workFilters{grid-template-columns:repeat(6,minmax(0,1fr))}
+.filler{grid-column:span var(--span,1);background:var(--sand);border:1px dashed var(--teal-l);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
+.filler b{font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.25;color:var(--teal)}
+.filler span{font-size:14.5px;color:var(--ink)}
+.does div:last-child:nth-child(odd){grid-column:1/-1}
 .fit-body{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:18px;padding-top:18px;border-top:1px dashed var(--line);align-items:center}
 .fit-body h3{font-size:clamp(21px,2.2vw,26px);margin-bottom:6px}
 .fit-body p{font-size:15.5px;color:var(--ink)}
@@ -166,13 +173,13 @@ section.band{background:var(--band);border-top:1px solid var(--line);border-bott
 .sharebox p{font-size:13px;color:var(--muted);margin-bottom:6px}
 
 /* ---------- results ---------- */
-.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}
-.metric{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 10px 14px;text-align:left;transition:transform .2s,border-color .2s,box-shadow .2s;border-top:4px solid var(--gold)}
+.metrics{display:grid;grid-template-columns:repeat(var(--c,4),minmax(0,1fr));gap:10px}
+.metric{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 14px 14px;text-align:left;min-width:0;transition:transform .2s,border-color .2s,box-shadow .2s;border-top:4px solid var(--gold)}
 .metric:nth-child(3n+2){border-top-color:var(--terra)}
 .metric:nth-child(3n){border-top-color:var(--teal-l)}
 .metric:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .metric[aria-pressed=true]{background:var(--sand);border-color:var(--teal)}
-.metric b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.75vw,25px);line-height:1.15;color:var(--teal);white-space:nowrap}
+.metric b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(19px,1.7vw,24px);line-height:1.2;color:var(--teal);overflow-wrap:anywhere}
 .metric span{display:block;font-size:12px;line-height:1.35;color:var(--muted);margin-top:6px}
 .lever{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:var(--r);padding:16px 22px;display:flex;gap:10px 22px;align-items:baseline;flex-wrap:wrap}
 .lever b{font-family:var(--serif);font-weight:500;font-size:22px;color:var(--teal);white-space:nowrap}
@@ -238,7 +245,7 @@ section.band{background:var(--band);border-top:1px solid var(--line);border-bott
 
 /* ---------- split tabs (compliance, tech, services) ---------- */
 .split{display:grid;gap:14px}
-.tablist{display:flex;flex-wrap:wrap;gap:8px}
+.tablist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .tab{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:14.5px;font-weight:500;color:var(--teal);line-height:1.3;transition:background .2s,border-color .2s}
 .tab:hover{border-color:var(--teal)}
 .tab small{font-size:12px;font-weight:600;color:var(--terra-d);background:var(--band);border-radius:999px;padding:2px 9px;flex:none}
@@ -316,14 +323,18 @@ mark{background:var(--gold-l);color:var(--teal-d);border-radius:3px;padding:0 2p
 .subhead h3{font-size:22px}
 
 /* ---------- references ---------- */
-.refs{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;align-items:start}
-.ref{grid-column:span 2}
-.ref:nth-child(n+4){grid-column:span 3}
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ref:first-child:nth-last-child(odd){grid-column:1/-1}
+.ref:first-child:nth-last-child(odd) blockquote{display:block;font-size:19px}
+.ref:first-child:nth-last-child(odd) .linkbtn{display:none}
+.ref{display:flex;flex-direction:column;align-items:flex-start}
+.ref .who{margin-top:auto;width:100%}
+.ref .linkbtn{margin-bottom:16px}
 .ref{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:var(--r);padding:22px}
 .ref:nth-child(even){border-top-color:var(--terra)}
 .ref blockquote{font-family:var(--serif);font-style:italic;font-size:16px;line-height:1.6;color:var(--teal-d);display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .ref.open blockquote{display:block}
-.ref .who{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.ref .who{padding-top:14px;border-top:1px dashed var(--line)}
 .ref .who b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;color:var(--teal)}
 .ref .who span{display:block;font-size:13.5px;color:var(--muted)}
 .ref .rel{display:inline-block;margin-top:8px;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-d)}
@@ -385,8 +396,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .hero .wrap{grid-template-columns:1fr;gap:36px}
   .fit-body{grid-template-columns:1fr;gap:20px}
   .vidcard:before{display:none}
-  .areas,.grid3,.refs{grid-template-columns:repeat(2,1fr)}
-  .ref,.ref:nth-child(n+4){grid-column:auto}
+  .areas,.grid3{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(var(--ct,4),minmax(0,1fr))}
+  .tablist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #workFilters{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fit-top{grid-template-columns:1fr}
   .lens .grid{grid-template-columns:1fr;gap:24px}
   .three{grid-template-columns:1fr}
   .svc{grid-template-columns:1fr}
@@ -397,13 +411,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .menu{padding:8px 18px 22px}
   section{padding:52px 0}
   .hero{padding:24px 0 44px}
-  .metrics{grid-template-columns:repeat(2,1fr)}
-  .metric:last-child:nth-child(odd){grid-column:span 2}
+  .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .evenchips,#workFilters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tab{font-size:13px;padding:10px}
   .fitbox{padding:18px}
-  .fit-top h2{flex-basis:100%}
+
   .viewing{font-size:12.5px;padding-left:14px}
   .metric b{font-size:22px}
   .areas,.grid3,.refs,.svc-tabs,.qv,.does{grid-template-columns:1fr}
+  .filler{grid-column:auto}
   .lens{padding:22px 18px}
   .lens .mini{grid-template-columns:repeat(2,1fr)}
   .panel{padding:20px 18px}
@@ -486,8 +502,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <div class="wrap">
     <div class="fitbox">
       <div class="fit-top">
-        <h2>I'm Hiring <em>a…</em></h2>
-        <div class="chips" id="roleChips" role="group" aria-label="Choose the role you are hiring for"></div>
+        <div><h2>I'm Hiring <em>a…</em></h2><button class="linkbtn" id="roleReset" hidden>Show Everything</button></div>
+        <div class="evenchips" id="roleChips" role="group" aria-label="Choose the role you are hiring for"></div>
       </div>
       <div class="fit-body">
         <div>
@@ -535,7 +551,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div><span class="kicker">My Work</span><h2>Systems &amp; <em>Toolkits</em></h2></div>
       <p>The dashboards, playbooks, workflows and plans I build to turn strategy into day-to-day execution. Open any one for the problem, what I built and the outcome.</p>
     </div>
-    <div class="chips" id="workFilters" role="group" aria-label="Filter work"></div>
+    <div class="evenchips" id="workFilters" role="group" aria-label="Filter work"></div>
     <p class="count" id="workCount"></p>
     <div class="grid3" id="workGrid"></div>
     <div class="more"><button class="btn line" id="workMore"></button></div>
@@ -792,6 +808,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     }
     function draw(r){
       var ids=r&&L[r].metrics&&L[r].metrics.length?L[r].metrics:S.RESULT_IDS,first=null;
+      ids=ids.filter(function(id){return metric(id)});ids=ids.slice(0,ids.length-ids.length%2);
+      var n=ids.length;box.style.setProperty('--c',n<=6?n:n/2);box.style.setProperty('--ct',n%3===0&&n<=6?3:n%4===0?4:2);
       clear(box);btns=[];
       ids.forEach(function(id){
         var m=metric(id);if(!m)return;
@@ -853,6 +871,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     });
   })();
 
+  /* ---------- keep every row of cards full ---------- */
+  var evenGrids=[];
+  function evenOut(grid){
+    if(evenGrids.indexOf(grid)<0)evenGrids.push(grid);
+    var old=grid.querySelector('.filler');if(old)grid.removeChild(old);
+    var n=grid.children.length,cols=getComputedStyle(grid).gridTemplateColumns.split(' ').length,rem=n%cols;
+    if(!n||cols<2||!rem)return;
+    var f=el('div','filler');f.style.setProperty('--span',cols-rem);
+    add(f,el('b',null,'Want the Story Behind One of These?'),el('span',null,'I can walk you through the problem, what I built and what changed.'),wireBook(el('a','btn sm','Book a Conversation')));
+    grid.appendChild(f);
+  }
+  var evenT;window.addEventListener('resize',function(){clearTimeout(evenT);evenT=setTimeout(function(){evenGrids.forEach(evenOut)},150)});
+
   /* ---------- work modal ---------- */
   function openWork(p){
     $('wmMeta').textContent=p._label+(p.company_or_project?' · '+p.company_or_project:'');
@@ -894,7 +925,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     function match(p,f){return f.id==='all'||(f.lane&&(p.career_lane||[]).indexOf(f.lane)>-1)||(f.tag&&(p.tags||[]).indexOf(f.tag)>-1)}
     function draw(){
       var f=F.filter(function(x){return x.id===cur})[0],list=ALL.filter(function(p){return match(p,f)});
-      clear(grid);(expanded?list:list.slice(0,FIRST)).forEach(function(p){grid.appendChild(workCard(p))});
+      clear(grid);(expanded?list:list.slice(0,FIRST)).forEach(function(p){grid.appendChild(workCard(p))});evenOut(grid);
       $('workCount').textContent='Showing '+Math.min(list.length,expanded?list.length:FIRST)+' of '+list.length+' work samples';
       more.parentNode.hidden=list.length<=FIRST;more.textContent=expanded?'Show Fewer':'Show All '+list.length+' Samples';
       F.forEach(function(x){chips[x.id].setAttribute('aria-pressed',String(x.id===cur))});
@@ -1018,7 +1049,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       items.forEach(function(p){p._label=p.format?p.format.split(' · ')[0]:p.group});
       function draw(){
         var list=items.filter(function(p){return cur==='all'||p.group===cur});
-        clear(grid);(exp?list:list.slice(0,FIRST)).forEach(function(p){grid.appendChild(workCard(p))});
+        clear(grid);(exp?list:list.slice(0,FIRST)).forEach(function(p){grid.appendChild(workCard(p))});setTimeout(function(){evenOut(grid)},0);
         moreW.hidden=list.length<=FIRST;more.textContent=exp?'Show Fewer':'Show All '+list.length;
         Object.keys(cs).forEach(function(k){cs[k].setAttribute('aria-pressed',String(k===cur))});
       }
@@ -1056,7 +1087,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   })();
 
   /* ---------- references ---------- */
-  S.REFERENCES.filter(function(r){return r.public!==false}).forEach(function(r){
+  S.REFERENCES.filter(function(r){return r.public!==false}).sort(function(a,b){return (b.relationship==='Direct supervisor')-(a.relationship==='Direct supervisor')}).forEach(function(r){
     var c=el('article','ref'),q=el('blockquote',null,'“'+r.quote+'”'),t=el('button','linkbtn','Read the Full Quote');
     t.addEventListener('click',function(){var o=c.classList.toggle('open');t.textContent=o?'Show Less':'Read the Full Quote'});
     var who=el('div','who');add(who,el('b',null,r.name),el('span',null,r.title+', '+r.company),el('span','rel',r.relationship));
@@ -1104,7 +1135,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     document.addEventListener('click',function(e){var b=e.target.closest('[data-share]');if(b)share(b)});
     function draw(r,quiet){
       var d=r?L[r]:null,ro=roleObj();
-      Object.keys(chips).forEach(function(k){chips[k].setAttribute('aria-pressed',String(k===(r||'all')))});
+      Object.keys(chips).forEach(function(k){chips[k].setAttribute('aria-pressed',String(k===r))});$('roleReset').hidden=!r;
       $('fitKicker').textContent=d?'Why Hire Me as Your '+ro.label:'Pick a Role and the Page Reorders Around It';
       $('fitTitle').textContent=d?d.title:'One Operator. Six Ways I Add Value.';
       $('fitText').textContent=d?d.positioning+' '+d.intro:'Choose the role you are hiring for. The results, leadership area, work samples, experience and resume that matter most for that seat move to the front.';
@@ -1117,9 +1148,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       pull(ro?ro.ref:DEFAULT_REF);
       $('viewing').hidden=!r;if(r)$('viewingName').textContent=ro.label;
     }
-    ROLES.concat([{id:'all',label:'Show Everything'}]).forEach(function(r){
-      var c=el('button','chip',r.label);c.addEventListener('click',function(){setRole(r.id==='all'?null:r.id)});chips[r.id]=c;box.appendChild(c);
+    ROLES.forEach(function(r){
+      var c=el('button','chip',r.label);c.addEventListener('click',function(){setRole(role===r.id?null:r.id)});chips[r.id]=c;box.appendChild(c);
     });
+    $('roleReset').addEventListener('click',function(){setRole(null)});
     $('viewingReset').addEventListener('click',function(){setRole(null);goTo('fit')});
     roleHooks.push(draw);
     var start=null;
