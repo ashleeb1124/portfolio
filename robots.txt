@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashleebryantbrand.netlify.app/sitemap.xml
