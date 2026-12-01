@@ -110,13 +110,19 @@ SITE.COMPLIANCE_QUOTE = 'I do not treat licensing as the last box before opening
 SITE.COMPLIANCE = [
   {
     id: 'licensing', title: 'Healthcare Licensing + Accreditation',
-    blurb: 'Accreditation, state licensing and the agencies behind them.',
+    blurb: 'Opening facilities and getting them licensed and accredited, in Florida and in other states.',
+    /* Add a  tags: ['Georgia', 'Texas']  line to any entry to show a row of labels (for example the states) under it. */
     detail: [
+      { name: 'Multi-State Facility Licensing', desc: 'Opening facilities and securing licensure in multiple states, not only Florida. I learn each state\'s rules, build the application package, coordinate with the agency and carry the facility through inspection to an active license.' },
+      { name: 'New Facility Openings + Initial Licensure', desc: 'New-site readiness from the first application to opening day: licensing applications, required policies and procedures, staffing-compliance requirements, background screening, inspection preparation and the operating documentation a surveyor expects to see.' },
+      { name: 'Behavioral Health + Substance-Use Treatment Licensing', desc: 'Licensing for behavioral health and substance-use treatment programs across levels of care, including residential, PHP and IOP, with the documentation and compliance processes each level requires.' },
+      { name: 'Residential + Geriatric Care Settings', desc: 'Regulatory and operational readiness for geriatric in-residence care delivered inside assisted living facilities, including provider enrollment, credentialing and compliance documentation.' },
       { name: 'The Joint Commission', desc: 'Accreditation readiness, survey preparation, documentation, corrective-action support, ongoing compliance and audit response.' },
-      { name: 'State Healthcare / Behavioral Health Licensing', desc: 'Facility licensing, license renewals, new-site readiness, regulatory documentation, inspection preparation, corrective actions and multi-state licensing coordination.' },
+      { name: 'State Healthcare / Behavioral Health Licensing Agencies', desc: 'Coordination with state health departments, behavioral-health authorities, licensing boards and other state agencies governing healthcare facilities and service delivery across multiple states.' },
       { name: 'Florida Agency for Health Care Administration (AHCA)', desc: 'Healthcare facility / provider regulatory requirements, licensing coordination, background-screening requirements, compliance documentation and operational readiness.' },
       { name: 'Florida Department of Children and Families (DCF)', desc: 'Behavioral health / substance-use treatment licensing, facility compliance, documentation, inspections, renewals and corrective-action processes.' },
-      { name: 'Other State Regulatory Agencies', desc: 'Coordination with state health departments, behavioral-health authorities, licensing boards and other state agencies governing healthcare facilities and service delivery across multiple states.' }
+      { name: 'License Renewals + Renewal Calendars', desc: 'Renewal tracking across sites and states so no license, registration or credential lapses, with owners and deadlines on one calendar.' },
+      { name: 'Inspections, Surveys + Corrective Action', desc: 'Inspection preparation, on-site survey support, evidence collection, corrective-action plans and the follow-up documentation that closes findings.' }
     ]
   },
   {
