@@ -11,7 +11,7 @@ SITE.CAREER = [
     place: 'Florida · Geriatric in-residence medical practice', lanes: ['ops', 'people', 'brand', 'transform'],
     built: 'A medical practice, from concept to operating company.',
     bullets: [
-      'Built a geriatric in-residence medical practice from concept to operating company, with no inherited infrastructure.',
+      'Built a geriatric in-residence medical practice from concept to operating company, with no inherited infrastructure, and opened it in 10 partner sites in under a year.',
       'Developed the business case, financial model, market and payer analysis, operating model, staffing plan, vendor structure and compliance framework.',
       'Implemented the EMR and data migration, patient intake and e-signature workflows, and the billing and revenue-cycle infrastructure.',
       'Completed CAQH, PECOS and Medicare credentialing so the practice could bill from the start.',
@@ -24,7 +24,7 @@ SITE.CAREER = [
       'Hired clinical and support staff and served as the sole point of contact for every employee question.',
       'Built the compliance program and kept personnel and credentialing files survey-ready.'
     ],
-    pills: ['0 → 1', '8 ALF sites', '$500K / month']
+    pills: ['0 → 1', '10 partner sites', '$500K / month']
   },
   {
     id: 'wave', org: 'The Wave International', role: 'Chief Operating Officer / Senior HR Leader', when: '2019 – Oct 2026', start: 2020,
@@ -33,7 +33,7 @@ SITE.CAREER = [
     bullets: [
       'Joined as Director of Human Resources in Sep 2019 and was promoted to COO within four months, into full enterprise operating leadership.',
       'Owned enterprise operations end to end: clinical service delivery, finance and accounting, billing, HR and payroll, credentialing, marketing, technology, vendors, facilities and compliance.',
-      'Scaled the organization from about $500K to $24M annualized revenue, acquiring and integrating existing centers and launching new ones to reach 10 facilities nationwide.',
+      'Scaled the organization from about $500K to $24M annualized revenue, acquiring and integrating existing centers and launching new ones to grow from 1 to 15 sites in multiple states.',
       'Built repeatable launch playbooks covering workforce forecasting, recruiting, credentialing, licensing, payer readiness, billing, facilities, technology, policies and opening-day execution.',
       'Forecast clinician and support-staff demand from licensed capacity, regulatory staffing ratios, expected census, hiring lead times, credentialing timelines and turnover.',
       'Directed billing, credentialing and payer-integration improvements that contributed about 20% more revenue and 25% fewer denials through cleaner claims and a faster path from onboarding to reimbursable care.',
@@ -60,7 +60,7 @@ SITE.CAREER = [
       "Administered payroll, benefits and 401(k) with brokers and vendors, and ran leave, workers' comp and unemployment claims.",
       'Created and led the DEI program and led remote and distributed teams.'
     ],
-    pills: ['$24M', '10 facilities', '15% OpEx cut', '~20% revenue lift']
+    pills: ['$24M', '1 → 15 sites', '15% OpEx cut', '~20% revenue lift']
   },
   {
     id: 'sec', org: 'SEC Global', role: 'Vice President, HR & Operations', when: '2013 – 2019', start: 2013,
