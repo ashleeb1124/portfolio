@@ -7,24 +7,40 @@ window.SITE = window.SITE || {};
 
 SITE.CAREER = [
   {
-    id: 'spiro', org: 'Spiro Senior', role: 'COO / Chief Compliance Officer', when: '2026 – Present', start: 2026,
+    id: 'spiro', org: 'Spiro Senior', role: 'COO / Chief Compliance Officer', when: 'Feb – Oct 2026', start: 2026,
     place: 'Florida · Geriatric in-residence medical practice', lanes: ['ops', 'people', 'brand', 'transform'],
     built: 'A medical practice, from concept to operating company.',
     bullets: [
-      'Built the practice from zero: business case, financial model, EMR and data migration, intake, billing and CAQH / PECOS / Medicare credentialing.',
-      'Sole operational, compliance and HR owner; built HR, payroll, benefits and job architecture from scratch.',
+      'Built a geriatric in-residence medical practice from concept to operating company, with no inherited infrastructure.',
+      'Developed the business case, financial model, market and payer analysis, operating model, staffing plan, vendor structure and compliance framework.',
+      'Implemented the EMR and data migration, patient intake and e-signature workflows, and the billing and revenue-cycle infrastructure.',
+      'Completed CAQH, PECOS and Medicare credentialing so the practice could bill from the start.',
+      'Sole operational, compliance and HR owner: stood up HR, payroll and benefits, job architecture, hiring, onboarding and compliance documentation.',
+      'Set launch readiness gates and ownership points across every workstream.',
       'Led brand strategy and launch marketing, from creative direction to paid media and SEO.'
     ],
     pills: ['0 → 1', '8 ALF sites', '$500K / month']
   },
   {
-    id: 'wave', org: 'The Wave International', role: 'Chief Operating Officer / Senior HR Leader', when: '2020 – Present', start: 2020,
+    id: 'wave', org: 'The Wave International', role: 'Chief Operating Officer / Senior HR Leader', when: '2020 – Oct 2026', start: 2020,
     place: 'Clearwater, FL · Multi-site behavioral health', lanes: ['ops', 'people', 'transform'],
     built: 'An operating backbone for a company that grew 48x.',
     bullets: [
-      'Scaled from about $500K to $24M annualized revenue, integrating existing centers and launching new ones to reach 10 facilities.',
-      'Sole People function: recruiting, payroll, total rewards, benefits, ER, investigations and HRIS (implemented BambooHR and Gusto).',
-      'Built launch playbooks, KPI dashboards and offshore accounting and after-hours call-center teams in India.'
+      'Promoted from Director of Human Resources (Sep 2019 – Jan 2020) into full enterprise operating leadership.',
+      'Owned enterprise operations end to end: clinical service delivery, finance and accounting, billing, HR and payroll, credentialing, marketing, technology, vendors, facilities and compliance.',
+      'Scaled the organization from about $500K to $24M annualized revenue, acquiring and integrating existing centers and launching new ones to reach 10 facilities nationwide.',
+      'Built repeatable launch playbooks covering workforce forecasting, recruiting, credentialing, licensing, payer readiness, billing, facilities, technology, policies and opening-day execution.',
+      'Forecast clinician and support-staff demand from licensed capacity, regulatory staffing ratios, expected census, hiring lead times, credentialing timelines and turnover.',
+      'Directed billing, credentialing and payer-integration improvements that contributed about 20% more revenue through cleaner claims and a faster path from onboarding to reimbursable care.',
+      'Designed clinical and EHR operating frameworks that improved patient outcomes and satisfaction about 30% while maintaining HIPAA, CMS and program-level compliance.',
+      'Cut operating expenses 15% through workflow redesign, automation, vendor management and tighter controls.',
+      'Established KPI dashboards, financial reviews and a recurring operating cadence that gave leadership real-time visibility into revenue, capacity, staffing and risk.',
+      'Sourced, contracted and managed two India-based teams, a four-person accounting team and an after-hours call center, run through daily standups and weekly strategy calls.',
+      'Built partnerships with hospital systems and payers.',
+      'Sole People function alongside COO duties: recruiting, onboarding, payroll, total rewards, benefits, leaves, employee relations, investigations, performance and offboarding.',
+      'Implemented BambooHR and Gusto from selection through configuration and data migration, and trained every employee and manager on self-service.',
+      'Built SOPs, lifecycle documentation and manager accountability frameworks so every new location launched on a consistent, compliant foundation.',
+      'Built public-company-ready HR infrastructure: compliance frameworks, policy documentation and audit-ready people operations aligned to SEC and Nasdaq requirements.'
     ],
     pills: ['$24M', '10 facilities', '15% OpEx cut', '~20% revenue lift']
   },
@@ -33,9 +49,14 @@ SITE.CAREER = [
     place: 'Tampa, FL · Multi-state solar construction', lanes: ['ops', 'people', 'transform'],
     built: 'The mobilization engine behind ~40 concurrent projects.',
     bullets: [
-      'Built the operating infrastructure for growth from ~5 Florida contracts to ~40 concurrent Southeast projects for major utility customers.',
-      'Led a 12+ person HR team (payroll, generalists, recruiters) supporting a 1,000+ person multi-state workforce.',
-      'Helped lead the NetSuite to Microsoft Dynamics transition and built real-time workforce and project BI.'
+      'Built the operating infrastructure for growth from about 5 Florida contracts to ~40 concurrent Southeast projects for major utility and power-company customers.',
+      'Owned mobilization of newly awarded contracts from post-sale handoff through launch: workforce plans, org structure, systems, reporting, vendors and contractors.',
+      'Directed workforce and capacity planning for a 1,000+ employee environment, matching hiring and resources to shifting project demand.',
+      'Led a 12+ person HR team (4 payroll specialists, 3 HR generalists, 5+ recruiters) supporting a multi-state workforce.',
+      'Owned talent acquisition, onboarding, employee relations, compensation, benefits, performance and org development, and coordinated multi-state compliance for every launch.',
+      'Built real-time BI on project activity, capacity, productivity and staffing so leaders could spot constraints early.',
+      'Standardized workflows across markets, cutting project timelines about 25% and payroll admin costs about 40%.',
+      'Helped lead the transition from NetSuite to Microsoft Dynamics, from workflow design through user adoption.'
     ],
     pills: ['~40 projects', '1,000+ employees', '25% faster', '40% lower admin cost']
   },
@@ -44,8 +65,12 @@ SITE.CAREER = [
     place: 'Acworth, GA · 20 clinics · ~450 employees', lanes: ['people', 'ops'],
     built: 'A hiring and onboarding machine for 20 clinic launches.',
     bullets: [
-      'Led a 5-person HR team and personally led hiring and onboarding for all 20 clinic launches.',
-      'Owned DTC retail operations: purchasing, inventory, replenishment, vendors and customer support.'
+      'Directed people and business operations for about 450 employees across 20 clinics and led the operational launch of all 20 locations.',
+      'Led a 5-person HR team (2 generalists, a benefits coordinator, 2 recruiters) and personally led hiring and onboarding for every site launch.',
+      'Owned retail and direct-to-consumer operations for health, wellness and skincare products: purchasing, inventory, replenishment, vendors and customer support.',
+      'Built retention and performance programs that cut turnover about 15% and earned Best Place to Work in Cobb County.',
+      'Built consistent hiring, training, employee relations and performance practices across the network.',
+      'Introduced HR technology used at all 20 sites.'
     ],
     pills: ['20 launches', '~15% lower turnover', 'Best Place to Work']
   },
@@ -55,8 +80,10 @@ SITE.CAREER = [
     built: 'HR that ran across two countries at once.',
     bullets: [
       'Led a 14-person HR team split between the U.S. and India: 5 generalists, an HR manager and 8 offshore recruiters.',
-      'Supported a Southern California Edison engagement with 150+ onsite consultants and a 360+ person India-based delivery team.',
-      'Benchmarked executive compensation, cutting related costs ~45%, and rebuilt the recruiting workflow to cut time-to-hire ~20%.'
+      'Embedded workforce leader on a Southern California Edison IT engagement with 150+ onsite consultants and a 360+ person India-based delivery team.',
+      'Delivered compensation, talent and org structure work across both countries.',
+      'Benchmarked executive compensation, cutting related costs about 45%.',
+      'Redesigned the recruiting workflow end to end, cutting time-to-hire about 20%.'
     ],
     pills: ['14-person U.S. + India team', '360+ offshore delivery', '~45% comp savings', '20% faster hiring']
   },
@@ -67,7 +94,8 @@ SITE.CAREER = [
     bullets: [
       'Stepped into an existing HR department that needed a reset and rebuilt it: policies, procedures, documentation and manager practices.',
       'Kept a California employer compliant with state labor law and with the workforce requirements of its government and commercial contracts.',
-      'Onboarded and supported engineers and IT professionals placed on client projects for NASA, Disney, Sony, FOX and Warner Bros.'
+      'Owned post-award onboarding for engineers and IT professionals placed on client projects for NASA, Disney, Sony, FOX and Warner Bros.',
+      'Led talent initiatives that improved retention about 25%.'
     ],
     pills: ['HR turnaround', 'CA + contract compliance', '25% better retention']
   },
@@ -76,7 +104,9 @@ SITE.CAREER = [
     place: 'Los Angeles, CA · Fortune 500 manufacturing', lanes: ['ops', 'people'],
     built: 'Four promotions in seven years, then the plant itself.',
     bullets: [
-      'Four promotions in seven years, from HR Assistant to HR Director, then promoted to run a 150-employee, three-shift bottling plant.'
+      'Four promotions in seven years: HR Assistant (2001), HR Generalist (2003), HR Manager (2005), HR Director (2007), then Plant Operations Manager.',
+      'As HR Director, owned full-cycle HR for a 150-person, three-shift plant, including labor relations, compensation, benefits and safety compliance.',
+      'Promoted to run day-to-day operations for the 150-employee, three-shift bottling plant across production, scheduling, quality, safety, labor and cost control.'
     ],
     pills: ['150 employees', '3 shifts']
   },

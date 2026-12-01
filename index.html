@@ -1001,9 +1001,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       var parts=c.place.split(' · ');add(org,document.createTextNode(c.org+' '),el('span',null,'· '+parts.join(' · ')));
       add(mid,el('h3',null,c.role),org);add(b,el('span','when',c.when),mid,pm);
       var more=el('div','more2'),body=el('div'),ul=el('ul');
-      c.bullets.forEach(function(x){ul.appendChild(el('li',null,x))});
+      var KEEP=4,extra=[],moreB=null;
+      c.bullets.forEach(function(x,k){var li=el('li',null,x);if(k>=KEEP&&c.bullets.length>KEEP+1){li.hidden=true;extra.push(li)}ul.appendChild(li)});
+      if(extra.length){moreB=el('button','linkbtn','Show All '+c.bullets.length+' Highlights +');moreB.setAttribute('aria-expanded','false');
+        moreB.addEventListener('click',function(){var o=extra[0].hidden;extra.forEach(function(li){li.hidden=!o});moreB.setAttribute('aria-expanded',String(o));moreB.textContent=o?'Show Fewer −':'Show All '+c.bullets.length+' Highlights +'})}
       var tg=el('div','tags');(c.pills||[]).forEach(function(p){tg.appendChild(el('span','tag',p))});
-      add(body,el('p','built',c.built),ul,tg);add(more,el('div'),body);
+      add(body,el('p','built',c.built),ul,moreB,tg);add(more,el('div'),body);
       var j={btn:b,more:more,pm:pm,id:c.id,el:w};jobs.push(j);
       b.addEventListener('click',function(){set(j,more.hidden);sync()});
       add(w,b,more);box.appendChild(w);set(j,i<2);
