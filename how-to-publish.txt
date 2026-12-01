@@ -1,8 +1,7 @@
 HOW TO PUBLISH YOUR SITE ON NETLIFY
 
-1. Unzip this file. You'll get a folder called "ashlee-bryant-site".
-   Keep everything inside it together: index.html, ashlee-bryant.jpg,
-   the 3 CV PDFs and the "work" folder.
+1. Download this whole folder. Keep everything together:
+   index.html, the "assets" folder and the "data" folder.
 
 2. Go to app.netlify.com and log in.
 
@@ -10,17 +9,23 @@ HOW TO PUBLISH YOUR SITE ON NETLIFY
 
 4. Open the "Deploys" tab.
 
-5. Drag the whole "ashlee-bryant-site" folder (the folder, not the zip)
-   onto the box that says "Drag and drop your site output folder here".
+5. Drag the whole folder onto the box that says
+   "Drag and drop your site output folder here".
 
 6. Wait about 30 seconds, then visit https://ashleebryantbrand.netlify.app
-   and refresh. Test the "Download my CV" menu and click a work sample.
+   and refresh.
 
-TO SWAP OR ADD A WORK SAMPLE LATER
-- Put the new image in the "work" folder.
-- Send it to Claude and ask to add it to the gallery, or copy one of the
-  <figure class="g"> blocks in index.html and change the file names and text.
+WHERE TO CHANGE THINGS (all in the "data" folder)
+- config.js      phone, email, LinkedIn, Calendly link, welcome video, resumes
+- metrics.js     the results numbers
+- pathways.js    the six "Where I Create Impact" areas
+- career.js      experience, education and certifications
+- projects.js    Systems & Toolkits work samples
+- consulting.js  consulting work samples
+- systems.js     tech stack and compliance lists
+- services.js    the three services
+- creative.js    brand, design and resume samples
+- references.js  references
 
-TO UPDATE A CV
-- Replace the PDF in the folder with the new one, using the exact same
-  file name, then drag the folder into Netlify again.
+TO UPDATE A RESUME
+- Replace the PDF in assets/resumes using the exact same file name.
